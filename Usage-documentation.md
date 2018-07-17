@@ -1,3 +1,11 @@
+### CI Integration
+
+All pull requests are automatically tested by Jenkins and will only be accepted if no test is broken.
+
+
+### Run integration Tests
+Runtime policy integration tests can be found at [[tng-tests|https://github.com/sonata-nfv/tng-tests]] sonata repository. Runtime policy lifecycle can be tested via the execution of [[policy lifecycle test|https://github.com/sonata-nfv/tng-tests/blob/master/tests/SP/SP.int.5/test_policy_lifecycle.sh]]
+
 ### Setup development environment
 ##### Prerequisites
 
@@ -9,14 +17,6 @@
 ```bash
 docker-compose up --build -d
 ```
-
-### CI Integration
-
-All pull requests are automatically tested by Jenkins and will only be accepted if no test is broken.
-
-
-## Run integration Tests
-Runtime policy integration tests can be found at [[tng-tests|https://github.com/sonata-nfv/tng-tests]] sonata repository. Runtime policy lifecycle can be tested via the execution of [[policy lifecycle test|https://github.com/sonata-nfv/tng-tests/blob/master/tests/SP/SP.int.5/test_policy_lifecycle.sh]]
 
 ## License
 
@@ -30,6 +30,6 @@ The following lead developers are responsible for this repository and have admin
 - Anastasios Zafeiropoulos ([@tzafeir ](https://github.com/azafeiropoulos))
 - Eleni Fotopoulou ([@elfo](https://github.com/efotopoulou))
 
-#### Feedback-Chanel
+### Feedback-Chanel
 
 * Please use the GitHub issues to report bugs.
