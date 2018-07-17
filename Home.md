@@ -1,6 +1,6 @@
 Welcome to the tng-policy-mngr wiki!
 
-[[images/5GTangoLogo.png]]
+[[images/sonata-5gtango-logo-500px.png]]
 
 # 5GTango policy manager
 1. [[Introduction|https://github.com/sonata-nfv/tng-policy-mngr/wiki/Introduction]]
