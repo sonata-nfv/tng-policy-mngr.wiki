@@ -13,7 +13,7 @@ Following table shows the API endpoints of the Policy Manager.
 | Deactivate Policy | `POST` |`/api/v1/{nsr_uuid}/deactivation` |
 
 
-Sample runtime policy descriptors can be found at [policy descriptor examples|https://github.com/sonata-nfv/tng-schema/tree/master/policy-descriptor/examples]
+Sample runtime policy descriptors can be found at [[policy descriptor examples|https://github.com/sonata-nfv/tng-schema/tree/master/policy-descriptor/examples]]
 
 
 Following can be seen a rule example:
