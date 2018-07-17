@@ -6,10 +6,8 @@
 * Docker compose version 3
 
 ##### Build and run tng-policy-mngr
-`docker-compose up --build -d`
-
 ```bash
-$ todo
+docker-compose up --build -d
 ```
 
 ### CI Integration
