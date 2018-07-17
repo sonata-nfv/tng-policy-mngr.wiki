@@ -1,7 +1,12 @@
 ### Setup development environment
 ##### Prerequisites
-* 
 
+* Sonata Service Platform local installation (recommended) or vpn connection to SP environment* 
+* Docker >= 1.13
+* Docker compose version 3
+
+##### Build and run tng-policy-mngr
+`docker-compose up --build -d`
 
 ```bash
 $ todo
