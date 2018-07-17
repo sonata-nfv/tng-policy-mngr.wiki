@@ -1,5 +1,5 @@
 ## Run integration Tests
-Runtime policy integration tests can be found at tng-tests sonata repository. Runtime policy lifecycle can be tested via the execution of [[policy lifecycle test|https://github.com/sonata-nfv/tng-tests/blob/master/tests/SP/SP.int.5/test_policy_lifecycle.sh]]
+Runtime policy integration tests can be found at [[tng-tests|https://github.com/sonata-nfv/tng-tests]] sonata repository. Runtime policy lifecycle can be tested via the execution of [[policy lifecycle test|https://github.com/sonata-nfv/tng-tests/blob/master/tests/SP/SP.int.5/test_policy_lifecycle.sh]]
 
 ## License
 
