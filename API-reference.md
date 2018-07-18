@@ -11,7 +11,7 @@ Following table shows the API endpoints of the Policy Manager.
 | Define a Runtime Policy as default | `PATCH` |`/api/v1/{policy_uuid}`|
 | Create the Placement Policy | `POST` |`/api/v1/placement`|
 | GET the Placement policy | `GET` |`/api/v1/placement`|
-
+| Pings to policy manager | `GET` |`/api/v1/pings`|
 
 ***
 
