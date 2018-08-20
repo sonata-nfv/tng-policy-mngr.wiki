@@ -27,17 +27,15 @@ As detailed in 5GTango deliverable d2.2, the Runtime Policies Manager is respons
 
 Following, are provided specifications with regards to the runtime policies descriptor, along with an example with the produced Drools file.
 
-
 Runtime Policies Facets
 
 Regarding the set of metrics to be included in the conditions part, it can be associated with configuration options of each VNF (component), resources usage metrics, VNF (component) profiling information, NS metrics focusing mainly on virtual links QoS characteristics as well as overall resources usage metrics. 
 
+* Component configuration metrics are related to metrics denoted on behalf of the application developer as component specific metrics and made available through the VNF descriptor. 
+* Resource usage metrics regard the average/min/max consumption of resources from the deployed component image over the virtualized infrastructure. 
+* Component characterization metrics regard the profiling result of a component and its mapping with one or more characteristics. 
+* With regards to network link monitoring metrics, a set of QoS characteristics are considered, as they can be mainly provided through the monitoring infrastructure of communication service providers. 
 
-Component configuration metrics are related to metrics denoted on behalf of the application developer as component specific metrics and made available through the VNF descriptor. 
-Resource usage metrics regard the average/min/max consumption of resources from the deployed component image over the virtualized infrastructure. 
-Component characterization metrics regard the profiling result of a component and its mapping with one or more characteristics. 
-With regards to network link monitoring metrics, a set of QoS characteristics are considered, as they can be mainly provided through the monitoring infrastructure of communication service providers. 
 
-
-The mindmap [@Fig:policy_cond] depicts the main conditions categories. 
+The mindmap ![](https://github.com/sonata-nfv/tng-policy-mngr/blob/master/images/policy_cond.png) depicts the main conditions categories. 
 
