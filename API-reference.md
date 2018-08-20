@@ -1,4 +1,5 @@
 Following table shows the API endpoints of the Policy Manager.
+tng-policy-mngr supports its own swagger endpoint at http://<ip_adress>/swagger-ui.html
 
 | Action | HTTP Method | Endpoint |
 | --------------- | ------- | -------------------------------------------- |
