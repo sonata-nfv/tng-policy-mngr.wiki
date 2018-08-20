@@ -9,7 +9,7 @@ Runtime policy integration tests can be found at [[tng-tests|https://github.com/
 ### Setup development environment
 #####  Built With (Dependencies)
 
-* Sonata Service Platform local installation (recommended) or vpn connection to SP environment* 
+* Sonata Service Platform local installation (recommended) or vpn connection to SP environment 
 * [Docker >= 1.13](https://www.docker.com/)
 * [Docker compose version 3](https://docs.docker.com/compose/)
 * [Java version 1.8](https://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html) - The programming language used
