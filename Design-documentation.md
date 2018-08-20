@@ -49,9 +49,9 @@ Runtime Policies Descriptor
 
 A NS Runtime Policy Descriptor (RPD) is a deployment template attached optionally to a NS referencing a set of enforcement rules, upon which certain actions are taken in order to meet some objectives described by specific SLAs. Policies themselves are formulated as event-condition-actions tuples with the semantics of “on event(s), if condition(s), do action(s).” 
 
-Our NS policy descriptor schema specifies the runtime policy to be enforced upon an NSD instantiation. It is based on concepts defined by state-of-the-art policy models such as SUPA \cite{supa}, DEN-ng Policy Model \cite{DENng}, XACML \cite{xacml} and The Policy Continuum \cite{continum}. It is, however, adapted and extended to meet the 5GTANGO specific needs.
+Our NS policy descriptor schema specifies the runtime policy to be enforced upon an NSD instantiation. It is based on concepts defined by state-of-the-art policy models such as SUPA, DEN-ng Policy Model, XACML and The Policy Continuum. It is, however, adapted and extended to meet the 5GTANGO specific needs.
 
-The schema is written in YAML and can be easily translated to JSON \cite{json}, e.g. by using a json-to-yaml translator \cite{yaml}.
+The schema is written in YAML and can be easily translated to JSON, e.g. by using a json-to-yaml translator.
 
 Sections of the Runtime Policy Descriptor
 
@@ -126,3 +126,5 @@ This section has to have at least one item with the following information:
 Each action also contains optional components as outlined below.
 
 **stability_period** indicates the period of time (minutes, hours, days) this action should not be enforced again upon being triggered.
+
+A policy descriptor example can be found at this link `[https://github.com/sonata-nfv/tng-schema/blob/master/policy-descriptor/examples/NS-squid-haproxy-Elasticity-Policy-Premium.yml](https://github.com/sonata-nfv/tng-schema/blob/master/policy-descriptor/examples/NS-squid-haproxy-Elasticity-Policy-Premium.yml)`
