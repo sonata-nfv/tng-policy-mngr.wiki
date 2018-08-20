@@ -13,6 +13,13 @@ Runtime policy integration tests can be found at [[tng-tests|https://github.com/
 * Docker >= 1.13
 * Docker compose version 3
 
+#####  Built With (Dependencies)
+
+* [Java version 1.8](https://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html) - The programming language used
+* [Maven](https://maven.apache.org/) - Dependency Management
+* [Drools version 7.7.0](https://www.drools.org/) - Business Rules Management System (BRMS) solution used so as to enforce policies
+* [Spring boot Framework 2.0.3 RELEASE](https://spring.io/projects/spring-boot) - Used application framework
+
 ##### Build and run tng-policy-mngr
 ```bash
 docker-compose up --build -d
