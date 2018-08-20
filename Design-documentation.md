@@ -46,7 +46,8 @@ With regards to the actions part of a policy definition, a set of actions are de
 * NS actions regard activation or altering of configuration of network monitoring and management mechanisms (e.g. monitoring of end-to-end delay among two connection endpoints, deployment of a network function or service, establishment of a VPN, etc.). 
 
 ![](https://github.com/sonata-nfv/tng-policy-mngr/blob/master/images/policy_act.png)
-Runtime Policies Descriptor
+
+### Runtime Policies Descriptor
 
 A NS Runtime Policy Descriptor (RPD) is a deployment template attached optionally to a NS referencing a set of enforcement rules, upon which certain actions are taken in order to meet some objectives described by specific SLAs. Policies themselves are formulated as event-condition-actions tuples with the semantics of “on event(s), if condition(s), do action(s).” 
 
@@ -54,7 +55,7 @@ Our NS policy descriptor schema specifies the runtime policy to be enforced upon
 
 The schema is written in YAML and can be easily translated to JSON, e.g. by using a json-to-yaml translator.
 
-### Sections of the Runtime Policy Descriptor
+#### Sections of the Runtime Policy Descriptor
 
 Following, we discuss the various sections of a policy descriptor. The general descriptor section contains some of the mandatory fields that have to be present in each and every policy descriptor. All other sections might be optional.
 #### General Descriptor Section
@@ -74,7 +75,7 @@ The general descriptor section also contains optional components as outlined bel
 **author** (optional) describes the author of the policy descriptor.
 **description** (optional) provides an arbitrary description of the policy.
 
-#### Policy Rules Section
+##### Policy Rules Section
 
 A policy has to include a list with at least one policy rule. For each policy rules, the following three fields are mandatory:
 
@@ -94,7 +95,7 @@ Each policy rule also contains optional components as outlined below.
 
 **duration** (optional) and aggregation (optional) indicate the specific time window and aggregation function (min,max,average). Sliding time windows allow the enablement of rules that will only match events occurring in the last X time units.
 
-#### Conditions Section
+##### Conditions Section
 
 The conditions section contains all the information regarding the events and thresholds that should be satisfied in order to trigger the actions list. The section is mandatory and starts with:
 
@@ -102,7 +103,7 @@ The conditions section contains all the information regarding the events and thr
 
 **rules** can be a list of expressions as defined at expression section OR can have the form of a nested recursive conditions, e.g. contain a condition and rules fields. 
 
-#### Expression Section
+##### Expression Section
 
 The expression section contains all the information regarding how a threshold can be matched to a specific event. The section is mandatory and contains the following fields:
 
@@ -112,7 +113,7 @@ The expression section contains all the information regarding how a threshold ca
 **operator** the operator of the threshold. This is defined at the operator enumeration and for the time being can be equal, less or greater.
 **value** the value of the threshold. 
 
-#### Actions Section
+##### Actions Section
 
 The actions section contains all the information regarding the actions that can be enforced upon the satisfaction of the conditions section. The section is mandatory and starts with:
 actions contains all the actions that can be enforced by the various orchestration 5GTANGO mechanisms.
