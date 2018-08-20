@@ -14,3 +14,30 @@ memory is also fed by policies associated with the deployed network services, as
 ![](https://github.com/sonata-nfv/tng-policy-mngr/blob/master/images/policyruleengine.png)
 
 During inference, triggering of actions is realized, taking into account the provided data. Such actions are tackled as suggestions that can be considered by various orchestration mechanisms for enhancing their effectiveness. These suggestions are made available in the Service Platform message broker, and thus can be dynamically consumed. Based on the adopted and successfully realized actions, policies validation is also taking place, leading to insights to network operators regarding the feasibility of the defined rules. 
+
+Overview
+
+As detailed in 5GTango deliverable d2.2, the Runtime Policies Manager is responsible for the enforcement of such policies over an instantiated NS. Towards the design and enforcement of a runtime policy, the following workflow is followed. 
+
+* Runtime policies definition is realised through a Policies Editor by the Service Provider, taking into account - optionally - the set of defined rules already available in the NSD and VNFDs. The final set of rules is based on the selections, insertions and updates on behalf of the Service Provider, avoiding in this way any potential contradictory rules.  The outcome of this process is a Policy Descriptor associated with a NS that follows a specific policy description schema. 
+* The created policy descriptor is validated. Actually, during the policy creation, validation mechanisms are applied within the policies editor, leading to a YAML-valid policies description. 
+* The validated policy descriptor is translated to Drools (rule based management system with specific syntax for rules description) that regards the engine being used for realizing real-time inference. The outcome of this process is a Drools file containing the set of expressions included in the policy.
+* Upon the instantiation of a NS, the Drools file associated with the NS policy is loaded to the Policy Manager components (Production Memory) responsible for keeping track of the set of defined rules.
+* Policies enforcement is realized during the overall lifecycle of the NS instance. Upon deployment of a NS, the selected policy is activated, leading to consumption of data and alerts made available in the Message Broker. Real time inference is taking place, taking into account the denoted set of rules, leading to the publication of suggested actions to the Message Broker in order to be consumed by the interested orchestration components. Upon termination of the NS instance, the associated rules are de-activated.
+
+Following, are provided specifications with regards to the runtime policies descriptor, along with an example with the produced Drools file.
+
+
+Runtime Policies Facets
+
+Regarding the set of metrics to be included in the conditions part, it can be associated with configuration options of each VNF (component), resources usage metrics, VNF (component) profiling information, NS metrics focusing mainly on virtual links QoS characteristics as well as overall resources usage metrics. 
+
+
+Component configuration metrics are related to metrics denoted on behalf of the application developer as component specific metrics and made available through the VNF descriptor. 
+Resource usage metrics regard the average/min/max consumption of resources from the deployed component image over the virtualized infrastructure. 
+Component characterization metrics regard the profiling result of a component and its mapping with one or more characteristics. 
+With regards to network link monitoring metrics, a set of QoS characteristics are considered, as they can be mainly provided through the monitoring infrastructure of communication service providers. 
+
+
+The mindmap [@Fig:policy_cond] depicts the main conditions categories. 
+
