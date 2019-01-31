@@ -144,20 +144,6 @@ POST body can be also found [here](https://github.com/sonata-nfv/tng-y1-demo/blo
 	"nsid":"c2dfff38-9650-42a9-a283-9b80c44a5fe2"
 }'`
 
-### Deactivate policy (if enforced upon deployment of a new network service)
-
-`curl -X GET \
-  http://int-sp-ath.5gtango.eu:8081/api/v1/deactivate/f093e187-3fff-481f-bec5-40b98b11b90c \
-  -H 'cache-control: no-cache' \
-  -H 'content-type: application/json' \
-  -H 'postman-token: 7e87ef6a-7d27-f079-a9be-a19db2249105' \
-  -d '{
-  "policy_uuid": "8d3398bb-cbc8-4e75-8bfc-98c41eeebbd0",
-  "nsr_uuid": "e68aeee88a704249ab2dc03eda6b3e8b1"
-}'`
-  
-
-
 ### Delete policy
 | Action | HTTP Method | Endpoint |
 | --------------- | ------- | -------------------------------------------- |
