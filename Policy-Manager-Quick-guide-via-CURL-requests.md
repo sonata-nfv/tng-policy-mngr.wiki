@@ -1,6 +1,6 @@
 In order to be able to test the following curl requests make sure that you have completed all steps described [at the quick guide of how to use service platform](https://sonata-nfv.github.io/sp) .
 
-Following curl request refer to the **ns-squid-haproxy** network service with version 0.2. All following actions  can be also performed via the sp platform. **ns-squid-haproxy** package has to be availabe at the sp platform in order to be able to use the following curl requests.
+Following curl requests refer to the **ns-squid-haproxy** network service with version 0.2. All following actions  can be also performed via the sp platform. **ns-squid-haproxy** package has to be availabe at the sp platform in order to be able to use the following curl requests.
 
 ### Create a new policy 
 POST body can be also found [here](https://github.com/sonata-nfv/tng-y1-demo/blob/master/tango/policies/NS-squid-haproxy-Elasticity-Policy-Premium.json)
