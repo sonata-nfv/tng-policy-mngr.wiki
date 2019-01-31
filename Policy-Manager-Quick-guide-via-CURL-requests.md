@@ -3,6 +3,10 @@ In order to be able to test the following curl requests, make sure that you have
 Following curl requests refer to the **ns-squid-haproxy** network service with version 0.2, that has to be available at the Service Platform.
 
 ### Create a new policy 
+| Action | HTTP Method | Endpoint |
+| --------------- | ------- | -------------------------------------------- |
+| Create a Runtime Policy | `POST` |`/api/v1`|
+
 POST body can be also found [here](https://github.com/sonata-nfv/tng-y1-demo/blob/master/tango/policies/NS-squid-haproxy-Elasticity-Policy-Premium.json)
 
 `curl -X POST \  
@@ -116,6 +120,10 @@ POST body can be also found [here](https://github.com/sonata-nfv/tng-y1-demo/blo
 }'`
 
 ### Bind Policy with SLA  
+| Action | HTTP Method | Endpoint |
+| --------------- | ------- | -------------------------------------------- |
+| Bind a Runtime Policy to an SLA | `PATCH` |`/api/v1/bind/{policy_uuid}`|
+
 `curl -X PATCH \  
   http://int-sp-ath.5gtango.eu:8081/api/v1/bind/0d544d12-7eba-4fdf-a6a5-159930ccffa8 \  
   -H 'content-type: application/json' \  
@@ -125,6 +133,9 @@ POST body can be also found [here](https://github.com/sonata-nfv/tng-y1-demo/blo
 }'
 `
 ### Define a policy as default
+| Action | HTTP Method | Endpoint |
+| --------------- | ------- | -------------------------------------------- |
+| Define a Runtime Policy as default | `PATCH` |`/api/v1/default/{policy_uuid}`|
 `curl -X PATCH \  
   http://int-sp-ath.5gtango.eu:8081/api/v1/default/098e257e-fd31-4347-8fb9-908d53ef6553 \
   -H 'content-type: application/json' \
@@ -134,6 +145,7 @@ POST body can be also found [here](https://github.com/sonata-nfv/tng-y1-demo/blo
 }'`
 
 ### Deactivate policy (if enforced upon deployment of a new network service)
+
 `curl -X GET \
   http://int-sp-ath.5gtango.eu:8081/api/v1/deactivate/f093e187-3fff-481f-bec5-40b98b11b90c \
   -H 'cache-control: no-cache' \
@@ -147,6 +159,10 @@ POST body can be also found [here](https://github.com/sonata-nfv/tng-y1-demo/blo
 
 
 ### Delete policy
+| Action | HTTP Method | Endpoint |
+| --------------- | ------- | -------------------------------------------- |
+| Delete a Runtime Policy | `DELETE` |`/api/v1/{policy_uuid}`|
+
 `curl -X DELETE \
 http://int-sp-ath.5gtango.eu:8081/api/v1/6a72ddc9-36e5-4055-8c58-d691b39d4cc6 
 `
