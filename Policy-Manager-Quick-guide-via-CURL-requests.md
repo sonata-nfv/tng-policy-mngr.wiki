@@ -135,7 +135,8 @@ POST body can be also found [here](https://github.com/sonata-nfv/tng-y1-demo/blo
 ### Define a policy as default
 | Action | HTTP Method | Endpoint |
 | --------------- | ------- | -------------------------------------------- |
-| Define a Runtime Policy as default | `PATCH` |`/api/v1/default/{policy_uuid}`|
+| Define a Runtime Policy as default | `PATCH` |`/api/v1/default/{policy_uuid}`|  
+
 `curl -X PATCH \  
   http://int-sp-ath.5gtango.eu:8081/api/v1/default/098e257e-fd31-4347-8fb9-908d53ef6553 \
   -H 'content-type: application/json' \
