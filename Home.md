@@ -8,4 +8,4 @@
 2. [[Design documentation|https://github.com/sonata-nfv/tng-policy-mngr/wiki/Design-documentation]]
 3. [[Usage documentation|https://github.com/sonata-nfv/tng-policy-mngr/wiki/Usage-documentation]]
 4. [[API reference|https://github.com/sonata-nfv/tng-policy-mngr/wiki/API-reference]]
-
+5. [[Quick Quide|https://github.com/sonata-nfv/tng-policy-mngr/wiki/quick-guide]]
