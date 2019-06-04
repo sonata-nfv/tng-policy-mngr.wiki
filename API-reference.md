@@ -7,6 +7,7 @@ tng-policy-mngr supports its own swagger endpoint at [http://<ip_adress>/swagger
 | GET a list of all Runtime policies matching a specific network service | `GET` |`/api/v1?ns_uuid={value}`|
 | Create a Runtime Policy | `POST` |`/api/v1`|
 | GET a Runtime policy | `GET` |`/api/v1/{policy_uuid}`|
+| Clone a Runtime policy | `GET` |`/api/v1/clone/{policy_uuid}`|
 | Update a Runtime Policy | `PUT` |`/api/v1`|
 | Delete a Runtime Policy | `DELETE` |`/api/v1/{policy_uuid}`|
 | Bind a Runtime Policy to an SLA | `PATCH` |`/api/v1/bind/{policy_uuid}`|
