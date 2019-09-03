@@ -4,7 +4,9 @@ All pull requests are automatically tested by Jenkins and will only be accepted 
 
 
 ### Run integration Tests
-Runtime policy integration tests can be found at [[tng-tests|https://github.com/sonata-nfv/tng-tests]] sonata repository. Runtime policy lifecycle can be tested via the execution of [[policy lifecycle test|https://github.com/sonata-nfv/tng-tests/blob/master/tests/SP/SP.int.5/test_policy_lifecycle.sh]]
+Runtime policy integration tests can be found at [[tng-tests|https://github.com/sonata-nfv/tng-tests]] sonata repository. Runtime policy lifecycle can be tested via the execution of
+* [[policy lifecycle test upon k8s |https://github.com/sonata-nfv/tng-tests/tree/master/tests/SP/test_service_reconfiguration_k8s]]
+* [[policy lifecycle test upon openstack |https://github.com/sonata-nfv/tng-tests/tree/master/tests/SP/test_service_reconfiguration_os]]
 
 ### Setup development environment
 #####  Built With (Dependencies)
