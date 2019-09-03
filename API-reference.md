@@ -1,7 +1,5 @@
 Following table shows the API endpoints of the Policy Manager.  
-
 Policy Manager APIs are also available at the  [central API documentation of the SONATA orchestrator](https://sonata-nfv.github.io/tng-doc/?urls.primaryName=5GTANGO%20POLICY%20MANAGER%20REST%20API) 
-  
 Finally tng-policy-mngr supports its own swagger endpoint at [http://<host>/swagger-ui.html]  
 
 
