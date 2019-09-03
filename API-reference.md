@@ -1,5 +1,7 @@
 Following table shows the API endpoints of the Policy Manager.
-tng-policy-mngr supports its own swagger endpoint at [http://<ip_adress>/swagger-ui.html](http://pre-int-sp-ath.5gtango.eu:8081/swagger-ui.html)
+tng-policy-mngr supports its own swagger endpoint at [http://<host>/swagger-ui.html]
+Policy Manager APIs are also available at the  [central API documentation of the SONATA orchestrator](https://sonata-nfv.github.io/tng-doc/?urls.primaryName=5GTANGO%20POLICY%20MANAGER%20REST%20API) 
+
 
 | Action | HTTP Method | Endpoint |
 | --------------- | ------- | -------------------------------------------- |
