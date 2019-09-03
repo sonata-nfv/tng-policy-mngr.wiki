@@ -34,8 +34,3 @@ The following lead developers are responsible for this repository and have admin
 
 - Eleni Fotopoulou ([@elfo](https://github.com/efotopoulou))
 - Anastasios Zafeiropoulos ([@tzafeir ](https://github.com/azafeiropoulos))
-
-
-### Feedback-Chanel
-
-* Please use the GitHub issues to report bugs.
