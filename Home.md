@@ -7,6 +7,5 @@
 # 5GTango policy manager
 1. [[Introduction|https://github.com/sonata-nfv/tng-policy-mngr/wiki/Introduction]]
 2. [[Design documentation|https://github.com/sonata-nfv/tng-policy-mngr/wiki/Design-documentation]]
-3. [[Usage documentation|https://github.com/sonata-nfv/tng-policy-mngr/wiki/Usage-documentation]]
-4. [[API reference|https://github.com/sonata-nfv/tng-policy-mngr/wiki/API-reference]]
-5. [[Quick Quide via CURL|https://github.com/sonata-nfv/tng-policy-mngr/wiki/Policy-Manager-Quick-guide-via-CURL-requests]]
+3. [[API reference|https://github.com/sonata-nfv/tng-policy-mngr/wiki/API-reference]]
+4. [[Quick Quide via CURL|https://github.com/sonata-nfv/tng-policy-mngr/wiki/Policy-Manager-Quick-guide-via-CURL-requests]]
