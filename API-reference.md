@@ -23,6 +23,7 @@ Finally tng-policy-mngr supports its own swagger endpoint at [http://<host>/swag
 | Create the Placement Policy | `POST` |`/api/v1/placement`|
 | GET the Placement policy | `GET` |`/api/v1/placement`|
 | Pings to policy manager | `GET` |`/api/v1/pings`|
+| Get all available NS metrics during creation of a Policy via the UI | `GET` |`/monitoring_metrics/{nsr_id}`|
 
 ***
 
